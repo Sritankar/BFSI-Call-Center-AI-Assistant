@@ -1,0 +1,152 @@
+[
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "How are loan interest rates decided?",
+    "output": "Interest rates may vary depending on market conditions, loan type, and bank policies."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "Is online banking safe?",
+    "output": "Never share OTP, passwords, or PINs with anyone. Banks never request such details over calls or messages."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "How is EMI calculated?",
+    "output": "EMI is calculated based on the loan amount, tenure, and applicable interest rate."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "Why was my payment declined?",
+    "output": "For declined payments, please verify account balance and payment details before retrying."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "What happens if I miss an EMI?",
+    "output": "Missing EMI payments may result in penalties and can affect your credit score."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "Can I prepay my loan?",
+    "output": "Loan prepayment may be allowed depending on bank policy and applicable charges."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "How long does a refund take?",
+    "output": "For declined payments, please verify account balance and payment details before retrying."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "What should I do if a transaction fails?",
+    "output": "For declined payments, please verify account balance and payment details before retrying."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "How can I check if I qualify for a loan?",
+    "output": "Banks evaluate loan eligibility based on financial history, income stability, and credit profile."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "Why was my payment declined?",
+    "output": "If a transaction fails, the amount is usually reversed within 24\u201348 hours. Please contact your bank if it is not credited."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "Can I prepay my loan?",
+    "output": "Loan prepayment may be allowed depending on bank policy and applicable charges."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "What is loan eligibility?",
+    "output": "Loan eligibility depends on income, credit score, employment history, and repayment capacity. Please contact your bank for a detailed evaluation."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "How are loan interest rates decided?",
+    "output": "Banks offer fixed or floating interest rates based on financial benchmarks."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "What is a floating interest rate?",
+    "output": "Interest rates may vary depending on market conditions, loan type, and bank policies."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "How can I check if I qualify for a loan?",
+    "output": "Banks evaluate loan eligibility based on financial history, income stability, and credit profile."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "Can I prepay my loan?",
+    "output": "Loan prepayment may be allowed depending on bank policy and applicable charges."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "How can I protect my bank account?",
+    "output": "Never share OTP, passwords, or PINs with anyone. Banks never request such details over calls or messages."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "Is online banking safe?",
+    "output": "If you suspect fraud, immediately contact your bank and block your account access."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "What is a fixed interest rate?",
+    "output": "Banks offer fixed or floating interest rates based on financial benchmarks."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "How are loan interest rates decided?",
+    "output": "Interest rates may vary depending on market conditions, loan type, and bank policies."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "How long does a refund take?",
+    "output": "If a transaction fails, the amount is usually reversed within 24\u201348 hours. Please contact your bank if it is not credited."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "How can I check if I qualify for a loan?",
+    "output": "Loan eligibility depends on income, credit score, employment history, and repayment capacity. Please contact your bank for a detailed evaluation."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "How can I check if I qualify for a loan?",
+    "output": "Loan eligibility depends on income, credit score, employment history, and repayment capacity. Please contact your bank for a detailed evaluation."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "What is a fixed interest rate?",
+    "output": "Interest rates may vary depending on market conditions, loan type, and bank policies."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "How are loan interest rates decided?",
+    "output": "Banks offer fixed or floating interest rates based on financial benchmarks."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "How do I download my bank statement?",
+    "output": "You can update your details using internet banking, mobile banking, or by visiting your bank branch."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "Are there penalties for late payment?",
+    "output": "Missing EMI payments may result in penalties and can affect your credit score."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "How are loan interest rates decided?",
+    "output": "Banks offer fixed or floating interest rates based on financial benchmarks."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "How can I check if I qualify for a loan?",
+    "output": "Loan eligibility depends on income, credit score, employment history, and repayment capacity. Please contact your bank for a detailed evaluation."
+  },
+  {
+    "instruction": "Answer the banking customer query professionally.",
+    "input": "Can I prepay my loan?",
+    "output": "Missing EMI payments may result in penalties and can affect your credit score."
+  }
+]

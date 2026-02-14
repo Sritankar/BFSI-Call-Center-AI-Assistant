@@ -1,0 +1,155 @@
+PERSONAL LOAN POLICIES AND GUIDELINES
+
+1. LOAN ELIGIBILITY CRITERIA
+
+Age Requirements:
+- Minimum age: 21 years
+- Maximum age at loan maturity: 60 years for salaried, 65 years for self-employed
+
+Income Requirements:
+- Minimum monthly income: ₹25,000 for salaried employees
+- Minimum annual income: ₹3,00,000 for self-employed individuals
+
+Employment Status:
+- Salaried: Minimum 2 years of work experience with at least 1 year in current organization
+- Self-employed: Minimum 3 years of business continuity
+
+Credit Score:
+- Minimum CIBIL score: 700
+- Applicants with score 650-699 may be considered with higher interest rates
+- Applicants below 650 require co-applicant or guarantor
+
+2. LOAN AMOUNTS AND TENURE
+
+Loan Amount:
+- Minimum: ₹50,000
+- Maximum: ₹40,00,000
+- Loan amount based on income multiplier (typically 15-20x monthly income)
+
+Loan Tenure:
+- Minimum: 12 months
+- Maximum: 60 months (5 years)
+- Extended tenure up to 84 months available for amounts above ₹10,00,000
+
+3. INTEREST RATES
+
+Standard Interest Rates (Annual):
+- Credit Score 750+: 10.50% - 12.00%
+- Credit Score 700-749: 12.50% - 14.00%
+- Credit Score 650-699: 14.50% - 16.00%
+
+Special Categories:
+- Government employees: 0.25% discount
+- Existing customers with good track record: 0.50% discount
+- Women borrowers: 0.25% discount
+
+Interest Calculation:
+- Reducing balance method used
+- Interest calculated on outstanding principal
+- No prepayment penalties after 6 months
+
+4. EMI CALCULATION AND PAYMENT
+
+EMI Formula:
+EMI = [P x R x (1+R)^N] / [(1+R)^N-1]
+Where:
+P = Principal loan amount
+R = Monthly interest rate (Annual rate/12/100)
+N = Number of monthly installments
+
+Payment Options:
+- Auto-debit from savings/current account (mandatory)
+- Payment due date: 5th of every month
+- Grace period: 3 days without penalty
+- Late payment charges: ₹500 or 2% of EMI, whichever is higher
+
+5. PROCESSING FEES AND CHARGES
+
+One-time Charges:
+- Processing fee: 2% of loan amount (minimum ₹1,000, maximum ₹15,000)
+- Documentation charges: ₹500 (non-refundable)
+- GST: 18% on processing fee
+
+Ongoing Charges:
+- Late payment penalty: ₹500 or 2% of EMI per month
+- EMI bounce charges: ₹750 per bounce
+- Loan foreclosure charges: Nil after 6 months, 4% before 6 months
+- Part-payment charges: Nil
+
+6. DOCUMENTATION REQUIREMENTS
+
+Salaried Individuals:
+- PAN Card (mandatory)
+- Aadhaar Card or Voter ID
+- Last 3 months salary slips
+- Last 6 months bank statements
+- Form 16 or last 2 years ITR
+- Employment proof/offer letter
+
+Self-Employed Individuals:
+- PAN Card (mandatory)
+- Aadhaar Card or Voter ID
+- Last 2 years ITR with computation
+- Last 12 months bank statements
+- Business proof (GST certificate, Trade license, etc.)
+- Last 2 years audited financials
+
+7. LOAN DISBURSEMENT PROCESS
+
+Timeline:
+- Application to approval: 2-3 working days
+- Approval to disbursement: 1-2 working days
+- Total processing time: 3-5 working days
+
+Disbursement Methods:
+- Direct credit to borrower's bank account
+- Cheque (in special cases)
+- RTGS/NEFT for urgent requirements
+
+8. PREPAYMENT AND FORECLOSURE
+
+Prepayment Rules:
+- Minimum part-payment: ₹10,000
+- Maximum part-payments per year: 4
+- Part-payment reduces principal, not tenure (unless requested)
+
+Foreclosure Rules:
+- Allowed after 6 months from disbursement
+- No foreclosure charges after 6 months
+- 4% foreclosure charges if within first 6 months
+- Request must be made 15 days in advance
+
+9. LOAN TOP-UP FACILITY
+
+Eligibility:
+- Existing customers with 12 EMIs paid on time
+- No default history
+- Credit score maintained above 700
+
+Top-up Amount:
+- Minimum: ₹50,000
+- Maximum: Original loan amount or 5x monthly income, whichever is lower
+- Combined outstanding should not exceed ₹40,00,000
+
+Interest Rate:
+- Same as existing loan or current applicable rate, whichever is higher
+- Processing fee: 1% of top-up amount
+
+10. DEFAULT AND RECOVERY
+
+Default Definition:
+- Missing 3 consecutive EMIs
+- Triggers recovery process
+
+Recovery Process:
+1. Reminder calls and emails (Days 4-30)
+2. Field visit by recovery agent (Days 31-60)
+3. Legal notice (Day 61+)
+4. Credit bureau reporting (Day 90+)
+5. Legal action (Day 120+)
+
+Impact of Default:
+- Credit score reduction
+- Negative impact on future loan applications
+- Additional recovery charges
+- Potential legal consequences

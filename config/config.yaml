@@ -1,0 +1,58 @@
+# BFSI AI Assistant Configuration
+
+# Model Configuration
+MODEL:
+  BASE_MODEL: "TinyLlama/TinyLlama-1.1B-Chat-v1.0"
+  MAX_LENGTH: 512
+  TEMPERATURE: 0.2          # lower temperature reduces hallucination
+  TOP_P: 0.9
+  DEVICE: "cpu"
+
+# Dataset Configuration
+DATASET:
+  PATH: "data/bfsi_dataset.json"
+  SIMILARITY_THRESHOLD: 0.65
+  EMBEDDING_MODEL: "sentence-transformers/all-MiniLM-L6-v2"
+
+# RAG Configuration (optimized for small knowledge base)
+RAG:
+  KNOWLEDGE_BASE_PATH: "knowledge_base/"
+  CHUNK_SIZE: 300
+  CHUNK_OVERLAP: 50
+  TOP_K: 4                  # 4 is a good balance of recall and speed
+  RETRIEVAL_THRESHOLD: 0.35 # improves retrieval reliability
+
+# Fine-tuning Configuration
+TRAINING:
+  LORA_R: 8
+  LORA_ALPHA: 16
+  LORA_DROPOUT: 0.05
+  LEARNING_RATE: 2e-4
+  BATCH_SIZE: 4
+  EPOCHS: 3
+  GRADIENT_ACCUMULATION_STEPS: 4
+
+# Safety and Compliance
+GUARDRAILS:
+  MAX_RESPONSE_LENGTH: 300
+  BLOCKED_TOPICS:
+    - "password"
+    - "pin"
+    - "otp"
+    - "cvv"
+    - "social security"
+  ALLOWED_DOMAINS:
+    - "loan"
+    - "emi"
+    - "interest"
+    - "payment"
+    - "account"
+    - "transaction"
+    - "insurance"
+    - "credit card"
+
+# API Configuration
+API:
+  HOST: "0.0.0.0"
+  PORT: 8000
+  LOG_LEVEL: "info"
